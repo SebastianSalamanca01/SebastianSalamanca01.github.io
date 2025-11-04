@@ -1,0 +1,82 @@
+---
+---
+
+@import "minima";
+
+// Colores personalizados
+$color-primario: #2c3e50;
+$color-secundario: #3498db;
+$color-texto: #333;
+
+// Personalizar el header
+.site-header {
+  background-color: $color-primario;
+  border-top: none;
+  border-bottom: 3px solid $color-secundario;
+}
+
+.site-title {
+  color: white !important;
+  font-size: 28px;
+  font-weight: bold;
+  
+  &:hover {
+    color: #ecf0f1 !important;
+  }
+}
+
+.site-nav .page-link {
+  color: white;
+  
+  &:hover {
+    color: #ecf0f1;
+  }
+}
+
+// Personalizar títulos de posts
+.post-title {
+  color: $color-primario;
+  font-size: 2em;
+}
+
+.post-link {
+  color: $color-secundario;
+  font-weight: 600;
+  
+  &:hover {
+    color: darken($color-secundario, 15%);
+    text-decoration: none;
+  }
+}
+
+// Mejorar el aspecto de las imágenes
+.post-content img {
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin: 20px 0;
+}
+
+// Personalizar listas de posts
+.post-list {
+  li {
+    border-bottom: 1px solid #e8e8e8;
+    padding: 20px 0;
+    
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+}
+
+// Footer
+.site-footer {
+  background-color: #f8f9fa;
+  border-top: 2px solid $color-secundario;
+}
+
+// Responsive
+@media screen and (max-width: 600px) {
+  .site-title {
+    font-size: 22px;
+  }
+}

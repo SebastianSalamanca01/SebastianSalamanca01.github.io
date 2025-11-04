@@ -1,0 +1,24 @@
+title: Mi Blog de Programación
+email: tu-email@ejemplo.com
+description: >-
+  Un blog sobre mi experiencia aprendiendo desarrollo web.
+  Aquí documento mi progreso con HTML, CSS y Jekyll.
+
+baseurl: ""
+url: ""
+
+# Build settings
+markdown: kramdown
+theme: minima
+plugins:
+  - jekyll-feed
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/
+
+# Show excerpts on homepage
+show_excerpts: true
